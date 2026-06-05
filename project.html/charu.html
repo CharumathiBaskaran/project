@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;}
+         header{
+        display: flex;
+        background-color: white;
+        padding: 20px;
+        width:100%;
+        height: 100px;
+        text-align: center;
+        justify-content: space-between;
+        align-items: center;
+        position: fixed;
+        top: 0;
+         }
+            header nav ol{
+                display: flex;
+                list-style: none;
+            }
+            .first_page{
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+                background-color: lightgray;
+                position: relative;                
+                top: 100px;
+            }
+            header nav ol li{
+                margin: 0 15px;
+            }
+             header nav ol li a{
+                text-decoration: none;
+                color: black;
+                font-size: 18px;
+            }
+            header nav ol li a:hover{
+                color: blue;
+            }
+             .parent{
+      display: flex;
+      background-color: blue;
+      padding: 20px;
+      width:100%;
+      height: 500px;
+      text-align: center;
+      justify-content: space-between;
+      align-items: center; 
+      flex-direction: row ;
+       }
+       .child{
+        width: 200px;
+        height: 200px;
+        background-color: red;
+        align-content: center;
+        text-transform: uppercase;
+       }
+            .child img{
+                width: 50px;
+                height: 50px;
+            }
+             button{
+                padding: 10px 20px;
+                font-size: 16px;
+                background-color: blue;
+                color: rgb(149, 24, 207); 
+                border-radius: 5px;
+                animation: buttonAnimation 2s infinite;
+             }
+                @keyframes buttonAnimation {
+                    0% {
+                         background-color: rgb(0, 255, 102); 
+                        }
+                    50% 
+                    { background-color: lightblue;
+                     }
+                    100% { 
+                        background-color: blue; 
+                    }
+                }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Logo</h1>
+        <nav>
+        <ol>
+            <li>
+                <a href="">Home</a>
+            </li>
+            <li>
+                <a href="">AboutUs</a>
+            </li>
+            <li>
+                <a href="">Contacts</a>
+            </li>
+        </ol>
+        </nav> 
+        <button>Login</button> 
+    </header>
+    <div class="first_page">
+        <h1>Welcome to our website</h1>
+        <p> Start your journey with confidence.</p>
+        <button>Get Started</button> 
+        </div>
+        <div class="parent">
+            <div class="child">yellow
+            <img src="picture.png" alt="picture"></div>
+            <div class="child">green  
+             <img src="picture.png" alt="picture"></div>
+             <div class="child">yellow
+              <img src="picture.png" alt="picture"></div>
+
+        </div>
+    </div>
+</body>
+</html>
